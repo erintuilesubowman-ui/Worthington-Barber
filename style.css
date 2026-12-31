@@ -1,0 +1,458 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Newsreader, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background: #24292f;
+  color: #f9f9f9;
+}
+
+h1, h2, h3 {
+  position: relative;
+  z-index: 1;
+  width: 100%;    
+  margin: 0;                           
+  padding: 0 max(7%, calc(50% - 18rem)) 0 max(7%, calc(50% - 18rem));
+  font-size: 28px;
+  text-align: left;
+  background: #f9f9f9;  
+  z-index: 1;
+}
+
+p {
+  position: relative;
+  z-index: 1;
+  width: 100%;                           
+  margin: 0;                   
+  padding: 0.5rem max(7%, calc(50% - 18rem)); 
+  line-height: 1.4;
+  font-size: 18px;
+  text-align: left;
+  background: #f9f9f9;  
+  z-index: 2;
+}
+
+.first-word-uppercase-p::first-letter {
+  font-size: 40px;
+  initial-letter: 2;
+  margin-inline-end: 0.1rem;
+}
+
+.newsreader-<bodyfont> {
+  font-family: "Newsreader", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.headimage {
+  position: sticky;
+  z-index: index 0;
+  top: 0;                          
+  height: 100%;                      
+  width: 100%;                           
+  object-fit: cover;                      
+  display: block; 
+  
+}
+.headimage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.headimgtext {
+  position: absolute;
+  bottom: 58%;
+  left: 5%;
+  font-family: "Newsreader", serif;
+   font-size: 3.8vw;
+   color: #f9f9f9;
+   object-fit: cover;
+}
+
+.fullimage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding:  .5rem 0rem .5rem 0rem;
+  width: 100%;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.fullimage img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.bigimage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+    padding: 0.5rem max(5%, calc(40% - 18rem));  
+  position: relative;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.bigimage img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.medimage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  padding: 0.5rem max(7%, calc(50% - 18rem));  
+  position: relative;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.medimage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  z-index: 1;
+  background-color: #f9f9f9;
+}
+
+.leftimg {
+  float: left;
+  width: 40%;
+  position: relative;
+  z-index: 3;
+  background-color: #f9f9f9;
+  margin: .5rem 1rem .5rem 5%;
+}
+
+.leftimg img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.smlleftimg {
+  float: left;
+  width: 30%;
+  position: relative;
+  z-index: 3;
+  background-color: #f9f9f9;
+  margin: .5rem 1rem .5rem 5%;
+}
+
+.smlleftimg img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.rightimg {
+  float: right;
+  width: 40%;
+  position: relative;
+  z-index: 3;
+  background-color: #f9f9f9;
+  margin: .5rem 5% .5rem 1rem;
+}
+
+.rightimg img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.smlrightimg {
+  float: right;
+  width: 30%;
+  position: relative;
+  z-index: 3;
+  background-color: #f9f9f9;
+  margin: .5rem 5% .5rem 1rem;
+}
+
+.smlrightimg img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+.fade-out-ledeimg {
+  animation: fadeOut linear both;
+  animation-timeline: scroll(root);
+  animation-range: 60vh 180vh;
+  z-index: 1;
+}
+   
+.fade-out {
+  animation: fadeOut linear both;
+  animation-timeline: scroll(root);
+  animation-range: 25vh 60vh;
+  z-index: 1;
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.video-container {
+  width: 100vw;
+  padding: .7rem .7rem;
+}
+
+.scroll-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  background: #000;
+}
+
+
+
+
+
+
+.floatimgtext {
+  position: absolute;
+  bottom: 25%;
+  left: 75%;
+  font-family: "Newsreader", serif;
+   font-size: 3.8vw;
+   color: #f9f9f9;
+   object-fit: cover;
+}
+
+.stickyimagevid { height: 200vh; }
+
+.stickyimage {
+  position: sticky;
+  top: 0;                                                                    
+  object-fit: cover;                      
+  display: block; 
+  display: flex;
+  margin: 1rem 0rem 0.7rem 0rem;
+  padding: 0rem 0rem 0rem 0rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.smlheadimgtext {
+  position: absolute;
+   font-size: 1.5vw;
+   color: #f9f9f9;
+}
+
+img {
+        display: block;
+        width: 100vw;
+        object-fit: cover;
+      } 
+
+
+
+
+
+.photocaption {
+  font-size: 10px;
+  color:#333;
+  display: flex;
+  align-self: flex-start;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: 80vw;
+  margin: 1rem 0 1rem calc(50% - 40vw);  /* 40 = half of 80 */
+}
+
+.col img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;   /* keeps all photos the same height */
+  object-fit: cover;
+}
+
+
+.slideshow-container {
+  max-width: 1000px;
+  padding: .5rem .5rem;
+  position: relative;
+  margin: auto;
+}
+
+.mySlides {
+  display: none;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 50%;
+  width: auto;
+  margin-top: -22px;
+  padding: 16px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #717171;
+}
+
+
+.imagewrap {
+  position: relative;
+  background-color: #000;
+}
+
+.imagewrap img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s;
+}
+
+.textonimage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  text-align: right;
+  font-family: "Newsreader", serif;
+  font-size: 3vw;
+  align-content: end;
+  bottom: 20%;
+  color: #f9f9f9;
+  opacity: 1;
+  z-index: 5;
+}
+
+.textoverimage {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  text-align: center;
+  font-family: "Newsreader", serif;
+  font-size: 1vw;
+  align-content: end;
+  bottom: 20%;
+  color: #f9f9f9;
+  opacity: 0;
+  transition: opacity 0.3s;
+  z-index: 5;
+}
+
+.imagewrap:hover img {
+  opacity: 0.7;
+}
+
+.imagewrap:hover .textoverimage {
+  opacity: 1;}
+
+  .divider {
+  border: none;
+  border-top: 2px solid #bbb;
+  width: 30%;
+  left: 35%;
+  position: relative;
+  align-self: center;
+  margin: 16px 0;
+  z-index: 4;
+}
+
+.footer {
+  font-size: 6dvh !important;
+ margin: 0;                   
+  padding: 0.5rem max(7%, calc(50% - 18rem)); 
+  background:#f9f9f9;
+}
+
+.footer p{
+  font-size: 14px !important;
+  position: relative;
+  z-index: 1;
+  width: 100%;                           
+  margin: 0;                   
+  line-height: 1.6;
+   padding: 0.5rem max(7%, calc(50% - 18rem));
+  text-align: center;
+  background:#f9f9f9;
+  z-index: 2;
+}
